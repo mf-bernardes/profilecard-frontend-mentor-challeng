@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
+
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    :root {
+      --color-green: hsl(75, 94%, 57%);
+      --color-white: hsl(0, 0%, 100%);
+      --color-grey-600: hsl(0, 0%, 28%);
+      --color-grey-700: hsl(0, 0%, 20%);
+      --color-grey-800: hsl(0, 0%, 12%);
+      --color-grey-900: hsl(0, 0%, 8%);
+    }
+
+    main{
+      background-color: var(--color-grey-900);
+      display: flex;
+      justify-content: center; 
+      align-items: center;
+      height: 100vh;
+    }
+
+    .profile-card {
+      background-color: var(--color-grey-800);
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      padding: 30px;
+      text-align: center;
+      width: 375px;
+    }
+
+    .profile-card img{
+      width: 30%;
+      border-radius: 50%;
+    }
+
+    .profile-card h1 {
+      color: var(--color-white);
+      font-size: 1.5em;
+      margin: 10px 0;
+    }
+
+    .profile-location {
+      font-size: 1rem;
+      color: var(--color-green);
+      font-weight: 400;
+    } 
+
+    .profile-description{
+      font-size: 0.75rem;
+      color: var(--color-white);
+      font-weight:lighter;
+    }
+    
+    .social-links a{
+      background-color: var(--color-grey-700);
+      color:white;
+      text-decoration: none;
+      font-weight: 800;
+      border-radius: 0.5rem;
+      padding: 1rem;
+      margin: 1rem 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .social-links a:hover{
+      background-color: var(--color-green);
+      transition: 0.3s;
+      color: var(--color-grey-700);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="profile-card">
+      <img src="./assets/images/avatar-jessica.jpeg" alt="Profile Picture">
+      <h1>Jessica Randall</h1>
+      <p class="profile-location">
+        London, United Kingdom
+      </p>
+      <p class="profile-description">
+        "Front-end developer and avid reader."
+      </p>
+      <div class="social-links">
+        <a href="#">GitHub</a> 
+        <a href="#">Frontend Mentor</a> 
+        <a href="#">LinkedIn</a> 
+        <a href="#">Twitter</a> 
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+    </div>
+  </main>
+</body>
+</html>
